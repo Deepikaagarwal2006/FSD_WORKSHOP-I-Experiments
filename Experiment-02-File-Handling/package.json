@@ -1,0 +1,12 @@
+{
+  "name": "exp02-fs",
+  "version": "1.0.0",
+  "description": "Experiment 2: File and Directory CRUD Operations Using the Node.js fs Module",
+  "main": "file-crud.js",
+  "scripts": {
+    "start": "node file-crud.js"
+  },
+  "keywords": ["nodejs", "fs", "crud", "promises"],
+  "author": "Deepika Agarwal",
+  "license": "ISC"
+}
