@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | FSD Workshop-I</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+    nav { background: #1e293b; padding: 14px 28px; display: flex; gap: 22px; align-items: center; }
+    nav strong { color: #fff; margin-right: auto; font-size: 1.05rem; }
+    nav a { color: #cbd5e1; text-decoration: none; font-weight: 500; }
+    nav a.active { color: #60a5fa; }
+    main { max-width: 780px; margin: 56px auto; padding: 36px; background: #fff; border-radius: 12px; box-shadow: 0 4px 20px rgba(15,23,42,.06); }
+    .badge { display: inline-block; background: #dbeafe; color: #1d4ed8; padding: 4px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+    h1 { margin: 14px 0 10px; font-size: 2rem; }
+    p { line-height: 1.6; color: #475569; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+    .card { padding: 16px; background: #f1f5f9; border-radius: 8px; }
+    .card h3 { margin: 0 0 6px; font-size: 1rem; color: #0f172a; }
+    .card p { margin: 0; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <strong>FSD Workshop-I</strong>
+    <a href="/" class="active">Home</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  <main>
+    <span class="badge">Experiment 06 · Route: /</span>
+    <h1>Home Page</h1>
+    <p>Welcome to the Express.js multi-page server created using the asynchronous Node.js <code>fs/promises</code> module. Each route reads and serves its own HTML file from the <code>public/</code> directory.</p>
+    <div class="cards">
+      <div class="card"><h3>Student</h3><p>Deepika Agarwal</p></div>
+      <div class="card"><h3>Roll No.</h3><p>2500320310044</p></div>
+      <div class="card"><h3>Section</h3><p>B.Tech ECE - A</p></div>
+    </div>
+  </main>
+</body>
+</html>
